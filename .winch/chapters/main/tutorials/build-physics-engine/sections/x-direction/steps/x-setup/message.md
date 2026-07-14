@@ -1,0 +1,1 @@
+まずimport tkinterでtkinterを使えるようにします。次にwidthとheightで、ボールが動ける範囲（黒い画面）の幅と高さを決めます。
